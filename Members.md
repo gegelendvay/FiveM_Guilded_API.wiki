@@ -1,4 +1,4 @@
-The Guilded API documentation for the following functions can be found here: https://www.guilded.gg/docs/api/members/ServerMember
+The Guilded API documentation for the following functions can be found here: https://www.guilded.gg/docs/api/members
 
 ## GetServerMember
 Call it by providing a member ID string as the parameter.
